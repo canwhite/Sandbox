@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "lib": ["ESNext"],
+    "module": "CommonJS",
+    "strict": false,
+    "noImplicitAny": false,
+    "outDir": "dist",
+    "rootDir": "rules",
+    "types": []
+  },
+  "tstl": {
+    "luaTarget": "5.4",
+    "noHeader": true
+  },
+  "include": ["rules/**/*.ts"]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "sandbox-rules",
+  "private": true,
+  "scripts": {
+    "build": "tstl"
+  },
+  "devDependencies": {
+    "typescript": "^6",
+    "typescript-to-lua": "^1.36"
+  }
+}
